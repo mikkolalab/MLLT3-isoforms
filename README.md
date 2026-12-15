@@ -6,7 +6,7 @@ All scripts and processed data from this paper could be found at the box directo
 All scripts and processed data related with Bulk RNA-sequencing data in this paper could be found at the sub-directory "Bulk RNA-sequencing": https://ucla.box.com/s/eud3sr6sqk28qbu4pch1o0bravkeqz98
 There are: 1. scripts to generate salmon index (salmon_index.sh) and to perform salmon quantification (salmon_quant.sh); 2. output of salmon quantification (salmon_output); 3. scripts and figures to visulize salmon quantification (quantification); 4. a mapping table to indicate which samples are included in set1, set2, and set4 (set_to_fastq.xlsx).
 
-# Single cell RNA sequencing
+# 3' Single cell RNA sequencing
 The aggreated single cell RNA sequencing Seurat object can be found at the sub-directory "Single-cell RNA sequencing/Seurat object":
 https://ucla.box.com/s/6cm7wo6upxy4qlsocs54odw6bw7fuy1s
 
