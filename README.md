@@ -40,7 +40,7 @@ The BAM files generated using the EPI2ME workflow were then used as input for a 
 
 the scripts can be found here：
 
-the isoform assignments results can be found here：
+the MLLT3 isoform assignment results can be found here：
 [https://ucla.box.com/s/bsifqr744wtc6d5jjsslqea14dtnb90l](https://ucla.box.com/s/228swz5g6w9rgthvzsudbsjvelhgbnj1)
 
 Based on the single-cell-level isoform assignments, we matched the assigned reads to individual cells using their corresponding cell barcodes and incorporated the resulting isoform count matrix as a separate assay in the Seurat object (assay name: lr_MLLT3_iso_manual_assignment). The original dimensional reductions derived from the short-read analysis were retained. This additional assay was then used to visualize and quantify the expression of different MLLT3 isoforms across tissues and cell types. the associated scripts can be found here: https://ucla.box.com/s/zu5ewj97bg5d3lv6po30qkafmhailvgw
