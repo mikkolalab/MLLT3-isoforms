@@ -34,11 +34,11 @@ There are: 1. Scripts to find open reading frames (subset.sh and find_ORFs.cds.p
 Scripts related transcript structure and abundance visulization could be found at "PacBio Iso-seq/Transcripts_plot": : https://ucla.box.com/s/3bhifp2avp8mwqt93hyxfojiv57ps1ln
 
 # ONT scRNA long read sequencing
-Selected Next GEM Single Cell 5' v2 (FL8 and 16 wks) and 5′ GEM-X v3 (FL11 and 20 wks, CB) single-cell cDNA libraries were subjected to Oxford Nanopore long-read sequencing to resolve MLLT3 transcript isoforms. To increase the accuracy of the isoform assignment and the identification of MLLT3-S2, we first incorporated characteristic exon annotation of MLLT3-S2 into the GENCODE v44 GTF file.The customized GTF file can be found here: 
+Selected Next GEM Single Cell 5' v2 (FL8 and 16 wks) and 5′ GEM-X v3 (FL11 and 20 wks, CB) single-cell cDNA libraries were subjected to Oxford Nanopore long-read sequencing to resolve MLLT3 transcript isoforms. To increase the accuracy of the isoform assignment and the identification of MLLT3-S2, we first incorporated characteristic exon annotation of MLLT3-S2 into the GENCODE v44 GTF file.The customized GTF file can be found here: https://ucla.box.com/s/rggmni1u7q9wswk8cun7niphpdxkwlhc
 
 The BAM files generated using the EPI2ME workflow were then used as input for a custom Python script to reassign sequencing reads to annotated MLLT3 isoforms using the customized GTF annotation. 
 
-the scripts can be found here：https://ucla.box.com/s/rggmni1u7q9wswk8cun7niphpdxkwlhc
+the scripts can be found here：
 
 the isoform assignments results can be found here：
 [https://ucla.box.com/s/bsifqr744wtc6d5jjsslqea14dtnb90l](https://ucla.box.com/s/228swz5g6w9rgthvzsudbsjvelhgbnj1)
