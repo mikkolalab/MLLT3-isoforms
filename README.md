@@ -7,14 +7,14 @@ All scripts and processed data related with Bulk RNA-sequencing data in this pap
 There are: 1. scripts to generate salmon index (salmon_index.sh) and to perform salmon quantification (salmon_quant.sh); 2. output of salmon quantification (salmon_output); 3. scripts and figures to visulize salmon quantification (quantification); 4. a mapping table to indicate which samples are included in set1, set2, and set4 (set_to_fastq.xlsx).
 
 # 3' Single cell RNA sequencing
-The aggreated single cell RNA sequencing Seurat object can be found at the sub-directory "Single-cell RNA sequencing/Seurat object":
+The aggreated 3' single cell RNA sequencing Seurat object can be found at the sub-directory "Single-cell RNA sequencing/Seurat object":
 https://ucla.box.com/s/6cm7wo6upxy4qlsocs54odw6bw7fuy1s
 
 The scripts used to analyzed the data and generate the figures can be found at the sub-directory "Single-cell RNA sequencing/scripts":
 https://ucla.box.com/s/9f9fcnlz5ocplakntm5euojo5f47otvq
 
 # 5' Single cell RNA sequencing
-The aggreated single cell RNA sequencing Seurat object can be found at the sub-directory "5'scRNAseq/seurat_object":
+The aggreated 5' single cell RNA sequencing Seurat object can be found at the sub-directory "5'scRNAseq/seurat_object":
 [https://ucla.box.com/s/6cm7wo6upxy4qlsocs54odw6bw7fuy1s](https://ucla.box.com/s/bjhlx9mx27yl0q9ildh2wn3r0rdofsz1)
 
 For standard alignment results, refer to the RNA assay. For alignment results generated using the customized GTF file located in "5'scRNAseq/customized_gtf/refdata-gex-GRCh38-2020-A_modified_MLLT3", refer to the sr_alignwithV32_MLLT3_iso assay.
