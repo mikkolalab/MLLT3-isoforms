@@ -32,3 +32,11 @@ Scripts and processed data related with open reading frame could be found at "Pa
 There are: 1. Scripts to find open reading frames (subset.sh and find_ORFs.cds.py); 2. Open reading frame predictions with different cutoffs and gene assemblies (custom_gtfs).
 
 Scripts related transcript structure and abundance visulization could be found at "PacBio Iso-seq/Transcripts_plot": : https://ucla.box.com/s/3bhifp2avp8mwqt93hyxfojiv57ps1ln
+
+# ONT scRNA long read sequencing
+Selected Next GEM Single Cell 5' v2 (FL8 and 16 wks) and 5′ GEM-X v3 (FL11 and 20 wks, CB) single-cell cDNA libraries were subjected to Oxford Nanopore long-read sequencing to resolve MLLT3 transcript isoforms. To increase the accuracy of the isoform assignment and the identification of MLLT3-S2, we first incorporated characteristic exon annotation of MLLT3-S2 into the GENCODE v44 GTF file.The customized GTF file located in subfolder "5'scRNAseq/customized_gtf/gencode.v44.sorted.mllt3-s2.gtf.gz":[https://ucla.box.com/s/6cm7wo6upxy4qlsocs54odw6bw7fuy1s](https://ucla.box.com/s/bjhlx9mx27yl0q9ildh2wn3r0rdofsz1)
+
+The BAM files generated using the EPI2ME workflow were then used as input for a custom Python script to reassign sequencing reads to annotated MLLT3 isoforms using the customized GTF annotation. the scripts can be found here：
+https://ucla.box.com/s/bsifqr744wtc6d5jjsslqea14dtnb90l
+
+Based on the single-cell-level isoform assignments, we matched the assigned reads to individual cells using their corresponding cell barcodes and incorporated the resulting isoform count matrix as a separate assay in the Seurat object (). The original dimensional reductions derived from the short-read analysis were retained. This additional assay was then used to visualize and quantify the expression of different MLLT3 isoforms across tissues and cell types.
