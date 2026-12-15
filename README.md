@@ -13,6 +13,13 @@ https://ucla.box.com/s/6cm7wo6upxy4qlsocs54odw6bw7fuy1s
 The scripts used to analyzed the data and generate the figures can be found at the sub-directory "Single-cell RNA sequencing/scripts":
 https://ucla.box.com/s/9f9fcnlz5ocplakntm5euojo5f47otvq
 
+# 5' Single cell RNA sequencing
+The aggreated single cell RNA sequencing Seurat object can be found at:
+https://ucla.box.com/s/6cm7wo6upxy4qlsocs54odw6bw7fuy1s
+
+The scripts used to analyzed the data and generate the figures can be found at:
+https://ucla.box.com/s/9f9fcnlz5ocplakntm5euojo5f47otvq
+
 # PacBio Iso-seq
 All scripts and processed data related with PacBio Iso-seq data in this paper could be found at the sub-directory "PacBio Iso-seq": https://ucla.box.com/s/lq3vhki2661kn9d1iol22qrnks8fxqg2
 
