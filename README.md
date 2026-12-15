@@ -17,7 +17,7 @@ https://ucla.box.com/s/9f9fcnlz5ocplakntm5euojo5f47otvq
 The aggreated single cell RNA sequencing Seurat object can be found at the sub-directory "5'scRNAseq/seurat_object":
 [https://ucla.box.com/s/6cm7wo6upxy4qlsocs54odw6bw7fuy1s](https://ucla.box.com/s/bjhlx9mx27yl0q9ildh2wn3r0rdofsz1)
 
-For standard alignment results, refer to the RNA assay; for alignment results generated using the customized GTF (V32_MLLT3_isoform), refer to the sr_alignwithV32_MLLT3_iso assay.
+For standard alignment results, refer to the RNA assay. For alignment results generated using the customized GTF file located in `5'scRNAseq/customized_gtf/refdata-gex-GRCh38-2020-A_modified_MLLT3`, refer to the sr_alignwithV32_MLLT3_iso assay.
 
 The scripts used to analyzed the data and generate the figures can be found at sub-directory "5'scRNAseq/scripts":
 [https://ucla.box.com/s/6cm7wo6upxy4qlsocs54odw6bw7fuy1s](https://ucla.box.com/s/bjhlx9mx27yl0q9ildh2wn3r0rdofsz1)
