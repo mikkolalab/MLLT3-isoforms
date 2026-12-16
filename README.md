@@ -17,7 +17,7 @@ https://ucla.box.com/s/9f9fcnlz5ocplakntm5euojo5f47otvq
 The aggreated 5' single cell RNA sequencing Seurat object can be found at:
 https://ucla.box.com/s/tlabbvwmva5myd3jhs6ta9fn3b2v76o7
 
-For standard alignment results, refer to the **sr_align_with_standard_GENECODEV32** assay. For alignment results generated using the customized GTF file (located at: https://ucla.box.com/s/1uw8langplbwhl339gey2tsfy3awm6ok), refer to the **sr_align_with_GENECODEV32_MLLT3_iso** assay.
+For standard alignment results, refer to the **sr_align_with_standard_GENCODEv32** assay. For alignment results generated using the customized GTF file (located at: https://ucla.box.com/s/1uw8langplbwhl339gey2tsfy3awm6ok), refer to the **sr_align_with_GENCODEv32_MLLT3_iso** assay.
 
 The scripts used to analyzed the data and generate the figures can be found at:
 https://ucla.box.com/s/27svhjopijq9fa4vqqyuelkzp1vjjfpb
