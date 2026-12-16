@@ -38,7 +38,7 @@ Selected Next GEM Single Cell 5' v2 (FL8 and 16 wks) and 5′ GEM-X v3 (FL11 and
 
 The BAM files generated using the EPI2ME workflow were then used as input for a custom Python script to reassign sequencing reads to annotated MLLT3 isoforms using the customized GTF annotation. 
 
-the scripts can be found here：
+the scripts can be found here：https://ucla.box.com/s/1297iad5aznmaoqb9ow51byxiajtdjjp
 
 the MLLT3 isoform assignment results can be found here：
 [https://ucla.box.com/s/bsifqr744wtc6d5jjsslqea14dtnb90l](https://ucla.box.com/s/228swz5g6w9rgthvzsudbsjvelhgbnj1)
