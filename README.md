@@ -25,22 +25,22 @@ https://ucla.box.com/s/27svhjopijq9fa4vqqyuelkzp1vjjfpb
 # PacBio Iso-seq
 All scripts and processed data related with PacBio Iso-seq data in this paper could be found at the sub-directory "PacBio Iso-seq": https://ucla.box.com/s/lq3vhki2661kn9d1iol22qrnks8fxqg2
 
-Scripts and processed data related with isoform quantification could be found at "PacBio Iso-seq/Isoform_quantification": https://ucla.box.com/s/zdvife2q56kobnuexdfywfftuzw75aqp. 
+Scripts and processed data related with isoform quantification can be found at "PacBio Iso-seq/Isoform_quantification": https://ucla.box.com/s/zdvife2q56kobnuexdfywfftuzw75aqp. 
 There are: 1. raw iso-seq data of one cord blood sample and one fetal liver sample (raw data); 2.scripts to perform adapter removement, polyA and chimeric reads elimination, alignment (s0.raw_read_processing.smk); 3.scripts to perform non-canonical splice junctions correction(s1.process_sams.smk), scripts to perform annotation, novel isoform identification, filteration, and quantification (s2.talon_pipeline.smk, s3.talon_filter.smk); 4. TPM per transript (combined_filt_talon_abundance_filtered.tsv)
 
-Scripts and processed data related with open reading frame could be found at "PacBio Iso-seq/Open_reading_frame_prediction": https://ucla.box.com/s/p0bpykd2jn48lgonuk0dk1bo9bbelccu
+Scripts and processed data related with open reading frame can be found at "PacBio Iso-seq/Open_reading_frame_prediction": https://ucla.box.com/s/p0bpykd2jn48lgonuk0dk1bo9bbelccu
 There are: 1. Scripts to find open reading frames (subset.sh and find_ORFs.cds.py); 2. Open reading frame predictions with different cutoffs and gene assemblies (custom_gtfs).
 
-Scripts related transcript structure and abundance visulization could be found at "PacBio Iso-seq/Transcripts_plot": : https://ucla.box.com/s/3bhifp2avp8mwqt93hyxfojiv57ps1ln
+Scripts related transcript structure and abundance visulization can be found at "PacBio Iso-seq/Transcripts_plot": : https://ucla.box.com/s/3bhifp2avp8mwqt93hyxfojiv57ps1ln
 
 # ONT scRNA long read sequencing
 Selected Next GEM Single Cell 5' v2 (FL8 and 16 wks) and 5′ GEM-X v3 (FL11 and 20 wks, CB) single-cell cDNA libraries were subjected to Oxford Nanopore long-read sequencing to resolve MLLT3 transcript isoforms. To increase the accuracy of the isoform assignment and the identification of MLLT3-S2, we first incorporated characteristic exon annotation of MLLT3-S2 into the GENCODE v44 GTF file.The customized GTF file can be found here: https://ucla.box.com/s/rggmni1u7q9wswk8cun7niphpdxkwlhc
 
 The BAM files generated using the EPI2ME workflow were then used as input for a custom Python script to reassign sequencing reads to annotated MLLT3 isoforms using the customized GTF annotation. 
 
-the scripts can be found here：https://ucla.box.com/s/1297iad5aznmaoqb9ow51byxiajtdjjp
+The scripts can be found here：https://ucla.box.com/s/1297iad5aznmaoqb9ow51byxiajtdjjp
 
-the MLLT3 isoform assignment results can be found here：
+The MLLT3 isoform assignment results can be found here：
 [https://ucla.box.com/s/bsifqr744wtc6d5jjsslqea14dtnb90l](https://ucla.box.com/s/228swz5g6w9rgthvzsudbsjvelhgbnj1)
 
 Based on the single-cell-level isoform assignments, we matched the assigned reads to individual cells using their corresponding cell barcodes and incorporated the resulting isoform count matrix as a separate assay in the Seurat object (assay name: lr_MLLT3_iso_manual_assignment). The original dimensional reductions derived from the short-read analysis were retained. This additional assay was then used to visualize and quantify the expression of different MLLT3 isoforms across tissues and cell types. The corresponding scripts are available here: https://ucla.box.com/s/zu5ewj97bg5d3lv6po30qkafmhailvgw
