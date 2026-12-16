@@ -23,7 +23,7 @@ The scripts used to analyzed the data and generate the figures can be found at:
 https://ucla.box.com/s/27svhjopijq9fa4vqqyuelkzp1vjjfpb
 
 # PacBio Iso-seq
-All scripts and processed data related with PacBio Iso-seq data in this paper could be found at the sub-directory "PacBio Iso-seq": https://ucla.box.com/s/lq3vhki2661kn9d1iol22qrnks8fxqg2
+All scripts and processed data related with PacBio Iso-seq data in this paper can be found at the sub-directory "PacBio Iso-seq": https://ucla.box.com/s/lq3vhki2661kn9d1iol22qrnks8fxqg2
 
 Scripts and processed data related with isoform quantification can be found at "PacBio Iso-seq/Isoform_quantification": https://ucla.box.com/s/zdvife2q56kobnuexdfywfftuzw75aqp. 
 There are: 1. raw iso-seq data of one cord blood sample and one fetal liver sample (raw data); 2.scripts to perform adapter removement, polyA and chimeric reads elimination, alignment (s0.raw_read_processing.smk); 3.scripts to perform non-canonical splice junctions correction(s1.process_sams.smk), scripts to perform annotation, novel isoform identification, filteration, and quantification (s2.talon_pipeline.smk, s3.talon_filter.smk); 4. TPM per transript (combined_filt_talon_abundance_filtered.tsv)
